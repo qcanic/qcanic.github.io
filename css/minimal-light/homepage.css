@@ -158,6 +158,14 @@ main { display: flow-root; }
 
 .section-nav a:hover { color: var(--accent); }
 
+html[lang="zh-Hans"] .section-nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 0;
+}
+
+html[lang="zh-Hans"] .section-nav a { justify-content: center; }
+
 .reading-column { border-color: var(--line); }
 .reading-column h2 { scroll-margin-top: 1.25rem; }
 

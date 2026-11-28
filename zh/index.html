@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="邱灿（Qiu Can）是中国科学院大学计算机系统结构专业硕士生，在中国科学院信息工程研究所开展研究。研究兴趣包括 RISC-V 处理器安全和 AI 辅助的硬件设计空间探索。">
+  <meta name="author" content="邱灿">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="邱灿｜国科大计算机系统结构">
+  <meta property="og:site_name" content="邱灿">
+  <meta property="og:description" content="邱灿（Qiu Can）是中国科学院大学计算机系统结构专业硕士生，在中国科学院信息工程研究所开展研究。研究兴趣包括 RISC-V 处理器安全和 AI 辅助的硬件设计空间探索。">
+  <meta property="og:image" content="https://qcanic.github.io/images/avatar.png">
+  <meta property="og:url" content="https://qcanic.github.io/zh/">
+  <meta property="og:locale" content="zh_CN">
+  <title>邱灿｜国科大计算机系统结构</title>
+  <link rel="canonical" href="https://qcanic.github.io/zh/">
+  <link rel="alternate" hreflang="en" href="https://qcanic.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://qcanic.github.io/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://qcanic.github.io/">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="87x87" href="/images/favicon-ucas.png">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://qcanic.github.io/zh/",
+      "inLanguage": "zh-Hans",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://qcanic.github.io/#person",
+        "name": "邱灿",
+        "alternateName": ["Qiu Can", "qcanic"],
+        "url": "https://qcanic.github.io/",
+        "image": "https://qcanic.github.io/images/avatar.png",
+        "affiliation": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "中国科学院大学"
+          },
+          {
+            "@type": "Organization",
+            "name": "网络空间安全防御全国重点实验室",
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "中国科学院信息工程研究所"
+            }
+          }
+        ],
+        "sameAs": ["https://github.com/qcanic"]
+      }
+    }
+  </script>
+  <script>
+    try {
+      const preference = localStorage.getItem('theme');
+      if (preference === 'light' || preference === 'dark') {
+        document.documentElement.dataset.theme = preference;
+      }
+    } catch {
+      // The stylesheet follows the system preference when storage is unavailable.
+    }
+  </script>
+  <link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
+  <link rel="stylesheet" href="/css/minimal-light/base.css">
+  <link rel="stylesheet" href="/css/minimal-light/homepage.css?v=20261128">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <div class="wrapper">
+    <header class="profile">
+      <div class="image avatar">
+        <img src="/images/avatar.png" alt="邱灿的头像" width="700" height="700" fetchpriority="high">
+      </div>
+      <div class="profile-identity">
+        <h1 id="page-title">邱灿</h1>
+        <p class="profile-role"><span lang="en">Qiu Can</span> · <a href="/" hreflang="en" lang="en">English</a></p>
+        <p>中国科学院大学 · 硕士研究生</p>
+        <p class="profile-email"><a href="mailto:qiucan@iie.ac.cn">qiucan@iie.ac.cn</a></p>
+      </div>
+      <div class="social-icons" role="group" aria-label="个人链接和主题设置">
+        <a href="https://github.com/qcanic" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <i class="fab fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="/archives/" aria-label="博客归档" title="博客归档">
+          <i class="fas fa-book-open" aria-hidden="true"></i>
+        </a>
+        <button class="theme-toggle" type="button" aria-label="深色模式" aria-pressed="false" title="切换深色模式" hidden>
+          <i class="fas fa-moon theme-moon" aria-hidden="true"></i>
+          <i class="fas fa-sun theme-sun" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav class="section-nav" aria-label="页面导航">
+        <a href="#about">简介</a>
+        <a href="#research">研究</a>
+        <a href="#experience">实习</a>
+        <a href="#posts">文章</a>
+        <a href="#education">教育</a>
+        <a href="#service">学生工作</a>
+        <a href="#awards">荣誉</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="reading-column">
+        <h2 id="about">个人简介</h2>
+        <p>我是邱灿（Qiu Can），在<a href="https://www.ucas.ac.cn/">中国科学院大学</a>攻读计算机系统结构专业硕士学位，在<a href="https://iie.cas.cn/">中国科学院信息工程研究所</a>的<a href="https://sklois.cn/sysgk/sysjj/">网络空间安全防御全国重点实验室</a>开展研究。研究兴趣包括处理器安全和电子设计自动化，关注 AI 辅助的硬件设计空间探索，以及面向高效大模型推理的硬件架构。</p>
+        <p>目前在北京开源芯片研究院的<a href="https://xiangshan.cc/">香山</a>昆明湖项目 CVM 组实习，参与 RISC-V 核的分支预测防护设计与验证，并使用 XS-GEM5 评估相关设计对处理器性能的影响。</p>
+        <p>2025 年毕业于<a href="https://en.cau.edu.cn/">中国农业大学</a>信息与电气工程学院计算机科学与技术专业，获工学学士学位。</p>
+
+        <h2 id="research">研究方向</h2>
+        <ul class="reading-list research-list">
+          <li><strong>电子设计自动化（EDA）</strong> · AI 辅助的硬件设计空间探索，以及面向大模型推理的硬件架构优化。</li>
+          <li><strong>处理器安全</strong> · 安全处理器微架构，关注分支预测和推测执行。</li>
+        </ul>
+
+        <h2 id="experience">实习经历</h2>
+        <ul class="entries">
+          <li>
+            <h3>北京开源芯片研究院 · RISC-V 安全实习生</h3>
+            <p class="entry-meta">香山昆明湖项目 · CVM 组 · <span class="entry-period"><time datetime="2026-07">2026 年 7 月</time>至今</span></p>
+            <p>参与昆明湖分支预测防护机制的设计、集成测试与安全验证，在 XS-GEM5 中建模并衡量性能取舍。</p>
+          </li>
+          <li>
+            <h3>百度 · AIGC 算法实习生</h3>
+            <p class="entry-meta">MEG · Search AI · <span class="entry-period"><time datetime="2025-04">2025 年 4 月</time>至<time datetime="2025-08">8 月</time></span></p>
+            <p>参与搜索图像超分辨率模型的开发和优化，复现 Real-ESRGAN，并使用自建数据集训练模型以支持产品部署。</p>
+          </li>
+          <li>
+            <h3>Easthome · LLM Agent Group</h3>
+            <p class="entry-meta">北京 · <span class="entry-period"><time datetime="2025-02">2025 年 2 月</time>至<time datetime="2025-03">3 月</time></span></p>
+            <p>开发客服对话系统，使用 LoRA 监督微调、多智能体协作和检索增强生成，支持意图识别、情感分析和服务闭环。</p>
+          </li>
+        </ul>
+
+        <h2 id="posts">精选文章</h2>
+        <ul class="reading-list writing-list">
+          <li><a href="/2023/11/27/%E4%BF%A1%E5%8F%B7%E9%87%8F%E6%9C%BA%E5%88%B6/">信号量机制</a><span class="writing-description">进程同步与互斥。</span></li>
+          <li><a href="/2023/04/22/MIPS%E6%B1%87%E7%BC%96%E7%A8%8B%E5%BA%8F/">MIPS 汇编程序</a><span class="writing-description">从机器指令到汇编语言。</span></li>
+          <li><a href="/2023/09/19/Rust%E6%89%80%E6%9C%89%E6%9D%83/">Rust 所有权</a><span class="writing-description">所有权、借用与内存安全。</span></li>
+          <li><a href="/2023/10/15/%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92/">线性回归</a><span class="writing-description">模型拟合与损失函数。</span></li>
+        </ul>
+        <p><a href="/archives/">查看全部文章</a></p>
+
+        <h2 id="education">教育经历</h2>
+        <ul class="entries">
+          <li>
+            <h3>中国科学院信息工程研究所</h3>
+            <p>网络空间安全防御全国重点实验室 · 计算机系统结构硕士研究生 · <time datetime="2025-09">2025 年 9 月</time>至今</p>
+          </li>
+          <li>
+            <h3>中国农业大学</h3>
+            <p>信息与电气工程学院 · 计算机科学与技术工学学士 · <time datetime="2021-09">2021 年 9 月</time>至<time datetime="2025-07">2025 年 7 月</time></p>
+          </li>
+        </ul>
+
+        <h2 id="service">学生工作</h2>
+        <ul class="entries">
+          <li>
+            <h3>学生会主席</h3>
+            <p class="entry-meta">中国科学院大学网络空间安全学院 · <span class="entry-period"><time datetime="2025-09">2025 年 9 月</time>至<time datetime="2026-07">2026 年 7 月</time></span></p>
+          </li>
+        </ul>
+
+        <h2 id="awards">荣誉</h2>
+        <ul class="reading-list">
+          <li>中国科学院大学优秀学生 · <time datetime="2026-06">2026 年 6 月</time></li>
+          <li>中国科学院大学优秀共青团干部 · <time datetime="2026-04">2026 年 4 月</time></li>
+          <li><span lang="en">Xizhi Scholarship</span>，中国农业大学 · <time datetime="2023-12">2023 年 12 月</time></li>
+          <li><span lang="en">Zhili Scholarship</span>，中国农业大学 · <time datetime="2022-12">2022 年 12 月</time></li>
+        </ul>
+
+        <h2 id="contact">联系方式</h2>
+        <p>北京 · <a href="mailto:qiucan@iie.ac.cn">qiucan@iie.ac.cn</a> · <a href="https://github.com/qcanic" target="_blank" rel="noopener">GitHub</a> · <a href="/tags/">博客标签</a></p>
+        <div class="site-note">
+          <p lang="en">There is no black magic in computers.</p>
+          <p>&copy; 2023–2026 邱灿 · <a href="https://github.com/yaoyao-liu/minimal-light" lang="en">Minimal Light</a></p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/js/profile-theme.js"></script>
+</body>
+</html>

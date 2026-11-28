@@ -4,24 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Qiu Can is an M.S. student at UCAS working on RISC-V processor security, with research interests in AI and hardware design space exploration.">
+  <meta name="description" content="Qiu Can studies computer architecture at UCAS and conducts research at the Institute of Information Engineering, CAS. Research interests include RISC-V processor security and AI-guided hardware design space exploration.">
   <meta name="author" content="Qiu Can">
   <meta name="keywords" content="Qiu Can, Can Qiu, QiuCan, qcanic, processor security, RISC-V, computer architecture, electronic design automation, hardware design space exploration, LLM inference">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Qiu Can - Homepage">
-  <meta property="og:site_name" content="Qiu Can - Homepage">
-  <meta property="og:description" content="Qiu Can is an M.S. student at UCAS working on RISC-V processor security, with research interests in AI and hardware design space exploration.">
+  <meta property="og:title" content="Qiu Can | Computer Architecture at UCAS">
+  <meta property="og:site_name" content="Qiu Can">
+  <meta property="og:description" content="Qiu Can studies computer architecture at UCAS and conducts research at the Institute of Information Engineering, CAS. Research interests include RISC-V processor security and AI-guided hardware design space exploration.">
   <meta property="og:image" content="https://qcanic.github.io/images/avatar.png">
+  <meta property="og:url" content="https://qcanic.github.io/">
   <link rel="canonical" href="https://qcanic.github.io/">
+  <link rel="alternate" hreflang="en" href="https://qcanic.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://qcanic.github.io/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://qcanic.github.io/">
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
   <link rel="icon" type="image/png" sizes="87x87" href="/images/favicon-ucas.png">
   <link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
-  <title>Qiu Can - Homepage</title>
+  <title>Qiu Can | Computer Architecture at UCAS</title>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ProfilePage",
       "url": "https://qcanic.github.io/",
+      "inLanguage": "en",
       "mainEntity": {
         "@type": "Person",
         "@id": "https://qcanic.github.io/#person",
@@ -65,7 +70,7 @@
     }
   </script>
   <link rel="stylesheet" href="/css/minimal-light/base.css">
-  <link rel="stylesheet" href="/css/minimal-light/homepage.css?v=20261124c">
+  <link rel="stylesheet" href="/css/minimal-light/homepage.css?v=20261128">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -76,7 +81,7 @@
       </div>
       <div class="profile-identity">
         <h1 id="page-title">Qiu Can</h1>
-        <p class="profile-role">M.S. Student · <a href="https://english.ucas.ac.cn/">UCAS</a></p>
+        <p class="profile-role">M.S. Student · <a href="https://english.ucas.ac.cn/">UCAS</a> · <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></p>
         <p>Institute of Information Engineering</p>
         <p class="profile-email"><a href="mailto:qiucan@iie.ac.cn">qiucan@iie.ac.cn</a></p>
       </div>
@@ -197,36 +202,6 @@
     </main>
   </div>
 
-  <script>
-    const root = document.documentElement;
-    const themeToggle = document.querySelector('.theme-toggle');
-    const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
-    const themeColor = document.querySelector('meta[name="theme-color"]');
-
-    function currentTheme() {
-      return root.dataset.theme || (systemTheme.matches ? 'dark' : 'light');
-    }
-
-    function updateThemeControl() {
-      const dark = currentTheme() === 'dark';
-      themeToggle.setAttribute('aria-pressed', String(dark));
-      themeColor.content = dark ? '#20212b' : '#ffffff';
-    }
-
-    themeToggle.addEventListener('click', () => {
-      const nextTheme = currentTheme() === 'dark' ? 'light' : 'dark';
-      root.dataset.theme = nextTheme;
-      updateThemeControl();
-      try {
-        localStorage.setItem('theme', nextTheme);
-      } catch {
-        // The selected theme still applies for this visit.
-      }
-    });
-
-    systemTheme.addEventListener('change', updateThemeControl);
-    updateThemeControl();
-    themeToggle.hidden = false;
-  </script>
+  <script src="/js/profile-theme.js"></script>
 </body>
 </html>
